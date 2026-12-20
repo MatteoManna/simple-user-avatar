@@ -3,8 +3,8 @@
  * Plugin Name:       Simple User Avatar
  * Plugin URI:        https://wordpress.org/plugins/simple-user-avatar/
  * Description:       Add a <strong>user avatar</strong> using images from your Media Library.
- * Version:           5.5
- * Requires at least: 4.0
+ * Version:           5.6
+ * Requires at least: 4.6
  * Requires PHP:      8.0
  * Author:            Matteo Manna
  * Author URI:        https://matteomanna.com/
@@ -24,7 +24,7 @@ if (!defined('ABSPATH')) {
  * @since 2.8
  */
 if (!defined('SUA_PLUGIN_VERSION')) {
-  define('SUA_PLUGIN_VERSION', '5.5');
+  define('SUA_PLUGIN_VERSION', '5.6');
 }
 
 if (!defined('SUA_USER_META_KEY')) {

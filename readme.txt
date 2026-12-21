@@ -4,7 +4,7 @@ Contributors: matteomanna
 Tags: avatar, user, picture, gravatar, media library
 Requires at least: 4.6
 Tested up to: 7.2
-Stable tag: 5.6
+Stable tag: 5.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,13 @@ No, it's really simple. Add/Remove buttons, stop.
 
 == Changelog ==
 
+
+= 5.7 =
+* Release Date - 21 December 2026
+* Removed the donation notice and related links
+* The existing avatar is no longer removed when an invalid attachment is submitted
+* Only image attachments can be set as avatar
+* Faster cleanup of user avatars when an attachment is deleted
 
 = 5.6 =
 * Release Date - 20 December 2026

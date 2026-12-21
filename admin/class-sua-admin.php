@@ -122,21 +122,21 @@ if (!class_exists('SimpleUserAvatar_Admin')) {
 
       $posted_id = isset($_POST[SUA_USER_META_KEY]) ? absint(wp_unslash($_POST[SUA_USER_META_KEY])) : 0;
 
-      // Nessun allegato inviato: l'utente ha rimosso l'avatar personalizzato.
+      // No attachment submitted: the user removed the custom avatar.
       if (!$posted_id) {
         delete_user_meta($user_id, SUA_USER_META_KEY);
 
         return true;
       }
 
-      // Valida l'allegato prima di toccare il meta, così un ID non valido non cancella l'avatar esistente.
+      // Validate the attachment before touching the meta, so an invalid ID does not delete the existing avatar.
       $attachment = get_post($posted_id);
 
       if (!$attachment || 'attachment' !== $attachment->post_type || 'inherit' !== $attachment->post_status && 'publish' !== $attachment->post_status) {
         return false;
       }
 
-      // L'allegato deve essere un'immagine (esclude PDF, video, ecc.).
+      // The attachment must be an image (excludes PDF, video, etc.).
       if (!wp_attachment_is_image($attachment)) {
         return false;
       }
@@ -156,7 +156,7 @@ if (!class_exists('SimpleUserAvatar_Admin')) {
         return;
       }
 
-      // Con $user_id = 0 e $delete_all = true elimina il meta di tutti gli utenti che usano questo allegato, in una sola query.
+      // With $user_id = 0 and $delete_all = true it removes the meta of every user using this attachment, in one query.
       delete_metadata('user', 0, SUA_USER_META_KEY, $post_id, true);
     }
   }

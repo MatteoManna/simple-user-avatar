@@ -1,7 +1,6 @@
 === Simple User Avatar ===
 
 Contributors: matteomanna
-Donate link: https://www.paypal.com/donate/?cmd=_donations&business=matteomanna87%40gmail%2ecom
 Tags: avatar, user, picture, gravatar, media library
 Requires at least: 4.6
 Tested up to: 7.2

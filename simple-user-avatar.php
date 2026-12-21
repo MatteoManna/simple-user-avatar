@@ -31,10 +31,6 @@ if (!defined('SUA_USER_META_KEY')) {
   define('SUA_USER_META_KEY', 'mm_sua_attachment_id');
 }
 
-if (!defined('SUA_TRANSIENT_NAME')) {
-  define('SUA_TRANSIENT_NAME', 'sua_notice_is_expired');
-}
-
 /**
  * Require classes
  *

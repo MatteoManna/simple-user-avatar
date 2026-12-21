@@ -18,7 +18,3 @@ You can help to translate this plugin to your language going to [Translating Wor
 ## Support
 
 If you need support you can write a **new topic** on [WordPress Support](https://wordpress.org/support/plugin/simple-user-avatar/). The author [Matteo Manna](https://www.linkedin.com/in/matteomanna/) will reply to you as soon as possible.
-
-## Donate
-
-_Simple User Avatar_ is an open source software. If you want to offer a coffee :coffee: to the author [Matteo Manna](https://www.linkedin.com/in/matteomanna/) you can donate using [PayPal](https://www.paypal.com/donate/?cmd=_donations&business=matteomanna87%40gmail%2ecom).

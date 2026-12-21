@@ -56,6 +56,7 @@ No, it's really simple. Add/Remove buttons, stop.
 * The existing avatar is no longer removed when an invalid attachment is submitted
 * Only image attachments can be set as avatar
 * Faster cleanup of user avatars when an attachment is deleted
+* The media selector now shows only images and allows a single selection
 * Added uninstall.php to remove the plugin data (user meta) on uninstall
 
 = 5.6 =

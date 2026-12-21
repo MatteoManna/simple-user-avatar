@@ -55,6 +55,8 @@ if (!class_exists('SimpleUserAvatar_Admin')) {
           'default_avatar_src' => $default_avatar_url,
           'default_avatar_srcset' => $default_avatar_url_2x ? $default_avatar_url_2x . ' 2x' : '',
           'input_name' => SUA_USER_META_KEY,
+          'media_title' => __('Select profile picture', 'simple-user-avatar'),
+          'media_button' => __('Use as profile picture', 'simple-user-avatar'),
         ]);
       }
     }
@@ -98,11 +100,11 @@ if (!class_exists('SimpleUserAvatar_Admin')) {
                 <button type="button" class="button" id="btn-media-add"><?php esc_html_e('Select', 'simple-user-avatar'); ?></button>
                 <button type="button" class="button <?php echo empty($attachment_id) ? 'hidden' : ''; ?>" id="btn-media-remove"><?php esc_html_e('Remove', 'simple-user-avatar'); ?></button>
               </div>
+              <input type="hidden" name="<?php echo esc_attr(SUA_USER_META_KEY); ?>" value="<?php echo esc_attr($attachment_id); ?>" />
             </td>
           </tr>
         </tbody>
       </table>
-      <input type="hidden" name="<?php echo esc_attr(SUA_USER_META_KEY); ?>" value="<?php echo esc_attr($attachment_id); ?>" />
       <?php
     }
 

@@ -63,23 +63,46 @@
     return attachment.url;
   }
 
+  let mediaFrame = null;
+
+  // Lazily create a single media frame, limited to images and without multiple selection.
+  function getMediaFrame() {
+    if (mediaFrame) {
+      return mediaFrame;
+    }
+
+    mediaFrame = wp.media({
+      title: sua_obj.media_title || 'Select profile picture',
+      button: { text: sua_obj.media_button || 'Use as profile picture' },
+      library: { type: 'image' },
+      multiple: false
+    });
+
+    mediaFrame.on('select', function () {
+      const attachment = mediaFrame.state().get('selection').first();
+
+      if (!attachment) {
+        return;
+      }
+
+      const data = attachment.toJSON();
+      const attachmentUrl = getBestAttachmentUrl(data);
+
+      updateAttachment(attachmentUrl, attachmentUrl, data.id);
+    });
+
+    return mediaFrame;
+  }
+
   $(function () {
-    if (!window.wp || !wp.media || !wp.media.editor) {
+    if (!window.wp || !wp.media) {
       return;
     }
 
     $(document)
       .on('click', selectors.buttonAdd, function (event) {
         event.preventDefault();
-
-        wp.media.editor.open();
-
-        wp.media.editor.send.attachment = function (_, attachment) {
-          const attachmentUrl = getBestAttachmentUrl(attachment);
-          const attachmentId = attachment && attachment.id ? attachment.id : '';
-
-          updateAttachment(attachmentUrl, attachmentUrl, attachmentId);
-        };
+        getMediaFrame().open();
       })
       .on('click', selectors.buttonRemove, function (event) {
         event.preventDefault();

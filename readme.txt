@@ -51,7 +51,7 @@ No, it's really simple. Add/Remove buttons, stop.
 
 
 = 5.7 =
-* Release Date - 21 December 2026
+* Release Date - 22 December 2026
 * Removed the donation notice and related links
 * The existing avatar is no longer removed when an invalid attachment is submitted
 * Only image attachments can be set as avatar
